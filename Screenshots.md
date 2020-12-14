@@ -10,6 +10,6 @@ Securely accept credit cards directly on your [WooCommerce](https://woocommerce.
 
 ### Beyond Pay for WooCommerce Configuration Settings
 
-**Plugin configuration screen in WooCommerce Settings > Payments ([see above](#configuration) for descriptions of these settings):**
+**Plugin configuration screen in WooCommerce Settings > Payments ([see the Configuration documentation](https://github.com/getbeyond/beyondpay_woocommerce/wiki/Configuration) for descriptions of these settings):**
 ![Beyond Pay for WooCommerce configuration settings](https://github.com/getbeyond/beyondpay_woocommerce/blob/master/assets/screenshot-2.png)
 ![Additional configuration settings for Beyond Pay plugin](https://github.com/getbeyond/beyondpay_woocommerce/blob/master/assets/screenshot-3.png)
